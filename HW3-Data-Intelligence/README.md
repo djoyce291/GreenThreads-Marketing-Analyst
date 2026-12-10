@@ -12,3 +12,5 @@ Portfolio summary of the one-page executive recommendation.
 Keep the planned $24,000 Instagram allocation, pace spending and review at approximately $1,100/day. Recalibrate after Denver’s first week. Historical phase comparisons are not causal estimates. The original submission reports checking CSV totals and March 2–6 spend and revenue.
 
 Original recommendation and supporting analysis link: to be added.
+
+https://docs.google.com/document/d/1PceKBuaByTN7UCfw-4-67gbijiJ1Fstb/edit?usp=sharing&ouid=115429596956838567674&rtpof=true&sd=true
